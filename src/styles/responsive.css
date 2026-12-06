@@ -1,0 +1,27 @@
+/* Responsive 3D carousel & geometric stage refinements */
+.carousel-stage {
+  perspective: 1650px;
+  perspective-origin: 50% 45%;
+}
+
+.carousel-ring {
+  transform-style: preserve-3d;
+}
+
+.carousel-card-slot {
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  will-change: transform, opacity;
+}
+
+@media (max-width: 1024px) {
+  .carousel-stage {
+    perspective: 1200px;
+  }
+}
+
+@media (max-width: 767px) {
+  .carousel-stage {
+    perspective: 950px;
+  }
+}

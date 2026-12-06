@@ -1,0 +1,108 @@
+:root {
+  --bg-main: #050505;
+  --bg-secondary: #0a0a0a;
+  --bg-card: #111111;
+  --electric-red: #ff003c;
+  --neon-red: #ff1744;
+  --crimson: #b00020;
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+  --font-display: "Outfit", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Electric Red Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #b00020 0%, #ff003c 50%, #b00020 100%);
+  border-radius: 9999px;
+  border: 2px solid #050505;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff1744;
+}
+
+/* Focus visibility */
+:focus-visible {
+  outline: 2px solid #ff003c;
+  outline-offset: 2px;
+}
+
+/* Dark Glass Surface Utility */
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(17, 17, 17, 0.84) 0%,
+    rgba(10, 10, 10, 0.9) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-red {
+  background: linear-gradient(
+    145deg,
+    rgba(22, 10, 13, 0.85) 0%,
+    rgba(10, 10, 10, 0.92) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 0, 60, 0.28);
+  box-shadow: 0 0 32px rgba(255, 0, 60, 0.08);
+}
+
+/* Hide default cursor only when custom desktop cursor is active */
+body.custom-cursor-active,
+body.custom-cursor-active a,
+body.custom-cursor-active button,
+body.custom-cursor-active [role="button"] {
+  cursor: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
